@@ -66,7 +66,7 @@ Práctica como hobbie el dibujo y la pintura.
 
 -------------------------------------------------------------------------------------------------------------------
 
-**Javier Alejandro Silva Murillo**
+# **Javier Alejandro Silva Murillo**
 
 
 **Estudiante de ingeniería de sistemas - Séptimo nivel**
@@ -84,7 +84,7 @@ https://co.linkedin.com/in/javier-silva-526483321
 Jaasmu.9@gmail.com
 
 -------------------------------------------------------------------------------------------------------------------
-**Johan Sebastián Villamizar Ortega**
+# **Johan Sebastián Villamizar Ortega**
 
 **Estudiante de ingeniería de sistemas - Séptimo nivel**
 
