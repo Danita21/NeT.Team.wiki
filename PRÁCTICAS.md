@@ -1,1 +1,1 @@
-FYFTY
+En este espacio se encuentran las prácticas realizadas por NeT.Team durante el semestre.
