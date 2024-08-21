@@ -49,6 +49,7 @@ dana.villamizar01@gmail.com
 # **Juan Sebastián Otero Vega**
 
 
+
 **Estudiante de ingeniería de sistemas - Sexto nivel**
 
 "Apasionado de la tecnología, el análisis de datos y la ciberseguridad"
@@ -60,8 +61,6 @@ Práctica como hobbie el dibujo y la pintura.
 **Enlaces de interés:**
 
 **Contacto:**
--juan2220053@correo.uis.edu.co
-
 -jsotero12555@gmail.com
 
 -------------------------------------------------------------------------------------------------------------------
