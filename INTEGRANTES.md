@@ -68,6 +68,7 @@ Práctica como hobbie el dibujo y la pintura.
 
 # **Javier Alejandro Silva Murillo**
 
+<img width="499" alt="image" src="https://github.com/user-attachments/assets/f5b1783c-04fe-46ce-8fbf-4da6ea66a4b8">
 
 **Estudiante de ingeniería de sistemas - Séptimo nivel**
 
