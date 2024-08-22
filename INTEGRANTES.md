@@ -48,7 +48,6 @@ dana.villamizar01@gmail.com
 
 # **Juan Sebastián Otero Vega**
 
-![](https://github.com/JuanSe2731/Fotoformal/blob/280a0b8132eba2a93a2761d7e0988a0c934f6804/Foto%20Formal.jpg) 
 
 **Estudiante de ingeniería de sistemas - Sexto nivel**
 
