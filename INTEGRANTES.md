@@ -51,6 +51,8 @@ dana.villamizar01@gmail.com
 
 **Estudiante de ingeniería de sistemas - Sexto nivel**
 
+![aed4c9ba-1f50-4265-a67a-414bb7a72727](https://github.com/user-attachments/assets/80c262c2-5f36-45d6-a5f0-6036ec88dee2)
+
 "Apasionado de la tecnología, el análisis de datos y la ciberseguridad"
 
 Estudiante de 19 años de la universidad industrial de Santander (UIS). Graduado del Colegio Agustiniano de Floridablanca en 2021. Interesado en el desarrollo de programas, las bases de datos y el procesamiento de imágenes. 
