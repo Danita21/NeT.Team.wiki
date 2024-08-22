@@ -50,6 +50,8 @@ dana.villamizar01@gmail.com
 
 ![aed4c9ba-1f50-4265-a67a-414bb7a72727](https://github.com/user-attachments/assets/fd281ef4-6aa9-43e5-8a19-6b5dc23da2c9)
 
+
+
 **Estudiante de ingeniería de sistemas - Sexto nivel**
 
 "Apasionado de la tecnología, el análisis de datos y la ciberseguridad"
