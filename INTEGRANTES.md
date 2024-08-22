@@ -48,9 +48,6 @@ dana.villamizar01@gmail.com
 
 # **Juan Sebastián Otero Vega**
 
-![aed4c9ba-1f50-4265-a67a-414bb7a72727](https://github.com/user-attachments/assets/fd281ef4-6aa9-43e5-8a19-6b5dc23da2c9)
-
-
 
 **Estudiante de ingeniería de sistemas - Sexto nivel**
 
@@ -86,6 +83,7 @@ Jaasmu.9@gmail.com
 
 -------------------------------------------------------------------------------------------------------------------
 # **Johan Sebastián Villamizar Ortega**
+<img width="499" alt="image" src="https://github.com/user-attachments/assets/d02c0612-85ad-4aea-af45-1842ce5a1f9c">
 
 **Estudiante de ingeniería de sistemas - Séptimo nivel**
 
